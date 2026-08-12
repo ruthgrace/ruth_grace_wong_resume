@@ -40,8 +40,10 @@
 
 \let\origunderline\underline
 \renewcommand{\underline}[1]{\origunderline{\smash{#1}}}
-
+\usepackage{enumitem}
+\setlist[itemize]{topsep=4pt, partopsep=0pt, parsep=0pt}
 \titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule] % Section formatting
+\titlespacing*{\section}{0pt}{12pt}{5pt}
 
 \pagestyle{scrheadings} % Print the headers and footers on all pages
 \clearpairofpagestyles
@@ -72,11 +74,7 @@
 
 San Francisco  {\large\textperiodcentered} ruthgracewong@gmail.com {\large\textperiodcentered} (628) 209 9005 {\large\textperiodcentered} \underline{\href{https://www.linkedin.com/in/ruthgracewong/}{LinkedIn}}
 }
-\begin{flushleft}
-\begin{tabularx}{\textwidth}{ll}
-\textbf{Languages/Tools} & Python, Go, Bash, Amazon Web Services, Docker\\
-\end{tabularx}
-\end{flushleft}
+
 
 %----------------------------------------------------------------------------------------
 %	SKILLS & TALKS
@@ -85,6 +83,16 @@ San Francisco  {\large\textperiodcentered} ruthgracewong@gmail.com {\large\textp
 %----------------------------------------------------------------------------------------
 %	EMPLOYMENT
 %----------------------------------------------------------------------------------------
+\vspace{-0.3cm}
+\begin{center}
+\textbf{Languages/Tools} \quad Python, Go, Bash, Amazon Web Services, Docker\\
+\end{center}
+
+\section{Summary}
+\begin{flushleft}
+Site reliability and infrastructure engineer with 8+ years scaling cloud systems at Pinterest. Skilled at leading cross-team infrastructure initiatives and turning operational complexity into reliable systems.
+\end{flushleft}
+
 \section{Relevant Experience}
 
 \renewcommand{\arraystretch}{1.3}
@@ -98,13 +106,12 @@ April 2025 to present\\
 \end{tabularx}
 \end{flushleft}
 }\endgroup
-\vspace{-0.1cm}
 \begin{itemize} \itemsep-0.2cm
 
 
 \item[$\cdot$] Built a screen agent app to control maps, music, to do list, draft messages, etc. hands-free.\\[10pt]
 \item[$\cdot$] Developed a test framework for accessibility apps that Android's native tools can't test.\\[10pt]
-\item[$\cdot$] Created a self-patching pipeline that auto-applies \& verifies fixes on \underline{\href{https://medium.com/@ruthgracewong/how-to-run-an-android-emulator-on-github-actions-0fafb96e568a}{an emulator in GitHub Actions}}.\\
+\item[$\cdot$] Created a self-patching pipeline that auto-applies \& verifies fixes on \underline{\href{https://medium.com/@ruthgracewong/how-to-run-an-android-emulator-on-github-actions-0fafb96e568a}{an emulator in GitHub Actions}}.\\[10pt]
 
 \end{itemize}
 
@@ -117,13 +124,11 @@ January 2022 to June 2024\\
 \end{tabularx}
 \end{flushleft}
 }\endgroup
-\vspace{-0.1cm}
 \begin{itemize} \itemsep-0.2cm
 
 \item[$\cdot$] Go-to expert on server config across 30 teams: set road maps, managed contractors, and worked with teams to implement best practices, freeing 10\% from maintaining nonstandard configs.\\[10pt]
 \item[$\cdot$] Reduced major outages by 50\% through atomized server configs, rearchitecting Puppet run to remove external deps, automatic serverspec and instance launch testing, and per-cluster alerting.\\[10pt]
-\item[$\cdot$] Upgraded OS on 150K servers via tooling, tech guidance, \& \underline{\href{https://medium.com/@ruthgracewong/tracking-down-a-memory-leak-b90883919f0e}{hands-on support}} for company-wide security compliance. Prototyped automated upgrades, work presented at 
-\underline{\href{https://www.usenix.org/conference/srecon19asia/presentation/menezes}{SREcon19 Asia}}.\\[10pt]
+\item[$\cdot$] Upgraded OS on 150K servers via tooling \& \underline{\href{https://medium.com/@ruthgracewong/tracking-down-a-memory-leak-b90883919f0e}{hands-on support}} for company security compliance.\\[10pt]
 
 \end{itemize}
 
@@ -137,32 +142,24 @@ July 2016 to December 2021\\
 \end{tabularx}
 \end{flushleft}
 }\endgroup
-\vspace{-0.1cm}
 \begin{itemize} \itemsep-0.2cm
 \item[$\cdot$] Contributed to company-wide Dockerization of microservices towards centralized upgrades and infra savings from container orchestration. Presented at SREcon (\underline{\href{https://www.usenix.org/conference/srecon18americas/presentation/wong}{Containerization War Stories}}).\\[10pt]
 \item[$\cdot$] Contributed to a \underline{\href{https://medium.com/pinterest-engineering/building-a-python-monorepo-for-fast-reliable-development-be763781f67}{Python monorepo}} that cut new-service setup from days to 1 hour by standardizing Docker build and deploy; 35+ microservices migrated.\\[10pt]
-\item[$\cdot$] Scaled on-call by training 10 engineers and updating 100+ runbooks and other docs over the years to sustain uptime across 100s of microservices. Evangelized reliability best practices across Eng.\\
+\item[$\cdot$] Scaled on-call by training 10 engineers and updating 100+ runbooks and other docs over the years to sustain uptime across 100s of microservices. Evangelized reliability best practices across Eng.\\[10pt]
 \end{itemize}
 
 \begingroup\setlength{\fboxsep}{0pt}
 \colorbox{mygray}{
 \begin{flushleft}
 \begin{tabularx}{\textwidth}{l}
-\textbf{Site Reliability Engineer Intern at Google -} \textit{Persistent Disk team}\\
-May 2015 - August 2015\\
+\textbf{Site Reliability Engineer Intern at Google -} \textit{Persistent Disk team, summer 2015}\\
 \end{tabularx}
 \end{flushleft}
 }\endgroup
-\vspace{-0.1cm}
-\begin{itemize} \itemsep-0.2cm
-\item[$\cdot$] Implemented compaction failure detection for storage segments, to give on-callers 2 weeks notice.\\
-\end{itemize}
-
 %----------------------------------------------------------------------------------------
 %	PROJECTS
 %----------------------------------------------------------------------------------------
 	
-\vspace{-0.5cm}
 \section{Leadership}
 
 \begingroup\setlength{\fboxsep}{0pt}
@@ -174,15 +171,13 @@ July 2025 - Present\\
 \end{tabularx}
 \end{flushleft}
 }\endgroup
-\vspace{-0.1cm}
-\begin{itemize} \itemsep-0.2cm
+\begin{itemize} \itemsep0pt
 \item[$\cdot$] Led 3 committee chairs and $\sim$30 volunteers across Voter Services, Membership, \& Technology.\\
 \item[$\cdot$] Integrated PayPal, Salesforce, \& Mailchimp, replacing month-long manual data sync.\\
 \item[$\cdot$] Built a volunteer coordinating team, growing the active base to 46 via outreach to 200+ orgs.\\
 
 \end{itemize}
 
-\vspace{-0.7cm}
 \section{Hardware}
 
 \begin{onehalfspacing}\setstretch{0.8}
@@ -194,6 +189,7 @@ July 2025 - Present\\
 \end{tabularx}
 \end{flushleft}
 \end{onehalfspacing}
+\vspace{-0.2cm}
 
 % \vspace{-0.5cm}
 % \section{Education}
